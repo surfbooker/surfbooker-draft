@@ -36,7 +36,7 @@ a {
   text-decoration: none;
 }
 
-a[href="/claim-or-update-a-listing/"] {
+a[href="/surfbooker-draft/claim-or-update-a-listing/"] {
   display: none !important;
 }
 

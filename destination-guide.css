@@ -226,3 +226,11 @@ a.nearby-card:hover { background: rgba(255, 255, 255, 0.12); }
   font-size: clamp(26px, 3vw, 36px);
   line-height: 1.2;
 }
+
+/* "Recommended" pill on a listing card, matching the Rwts page. */
+.badge.recommended {
+  background: #35b8c9;
+  color: #0f2a33;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+}

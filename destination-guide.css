@@ -242,3 +242,14 @@ a.nearby-card:hover { background: rgba(255, 255, 255, 0.12); }
   .dg-row.has-img { grid-template-columns: 96px minmax(0, 1fr); }
   .dg-row.has-img > img { width: 96px !important; height: 72px !important; }
 }
+
+/* Compact hero, cropped and laid out like the Rwts page: 340px tall, title and location low on the left. */
+.dg-hero.dg-hero-compact { min-height: 0; height: 340px; }
+.dg-hero.dg-hero-compact .dg-hero-media img { object-position: center 60%; }
+.dg-hero.dg-hero-compact .dg-hero-inner { padding: 0 0 112px; }
+.dg-hero.dg-hero-compact h1 { margin: 0; line-height: .95; }
+.dg-hero.dg-hero-compact .hero-sub { margin-top: .5rem !important; }
+@media (max-width: 640px) {
+  .dg-hero.dg-hero-compact { height: 250px; }
+  .dg-hero.dg-hero-compact .dg-hero-inner { padding-bottom: 28px; }
+}

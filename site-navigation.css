@@ -276,10 +276,10 @@ header.hero > .sb-primary-nav {
 }
 
 /* One title scale for every page, matching the Rwts page:
-   page title (H1) 35-54px, section headings 32-48px, location/address line under the title. */
+   page title (H1) 35-54px, section headings 24-34px, location/address line under the title. */
 html body h1 {
   font-size: clamp(2.2rem, 5vw, 3.4rem) !important;
-  line-height: 1 !important;
+  line-height: .95 !important;
 }
 html body .section-head h2,
 html body .section-heading h2,
@@ -291,8 +291,16 @@ html body .accommodation-cta h2,
 html body .availability-copy h2,
 html body .food-section h2,
 html body .food-callout h2 {
-  font-size: clamp(2rem, 4.2vw, 3rem) !important;
+  font-size: clamp(1.5rem, 3vw, 2.1rem) !important;
   line-height: 1.08 !important;
+}
+/* Small section labels above headings, as on the Rwts page. */
+html body .section-head .dg-eyebrow,
+html body .section-head .eyebrow,
+html body .section-heading .eyebrow,
+html body .section-heading .section-label,
+html body .accommodation-section .section-label {
+  font-size: .95rem !important;
 }
 html body .hero-sub {
   display: block;
@@ -302,7 +310,7 @@ html body .hero-sub {
   color: inherit !important;
   opacity: .92;
   font-family: "Space Grotesk", sans-serif;
-  font-size: .78rem !important;
+  font-size: .74rem !important;
   font-weight: 700;
   letter-spacing: .14em;
   text-transform: uppercase;

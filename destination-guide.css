@@ -235,11 +235,10 @@ a.nearby-card:hover { background: rgba(255, 255, 255, 0.12); }
 }
 
 /* Food & drink rows with a photo on the left. */
-.dg-row.has-img { grid-template-columns: 180px minmax(0, 1fr) auto; grid-template-rows: auto 1fr; }
-.dg-row.has-img > img { grid-row: 1 / span 2; width: 180px; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px; display: block; }
+.dg-row.has-img { grid-template-columns: 120px minmax(0, 1fr) auto; grid-template-rows: auto 1fr; align-items: center; }
+.dg-row.has-img > img { grid-row: 1 / span 2; width: 120px; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px; display: block; }
 .dg-row.has-img > p { grid-column: 2 / -1; }
 @media (max-width: 640px) {
-  .dg-row.has-img { grid-template-columns: 1fr; }
-  .dg-row.has-img > img { grid-row: auto; width: 100%; }
-  .dg-row.has-img > p { grid-column: 1; }
+  .dg-row.has-img { grid-template-columns: 96px minmax(0, 1fr); }
+  .dg-row.has-img > img { width: 96px !important; height: 72px !important; }
 }

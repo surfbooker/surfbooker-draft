@@ -256,3 +256,6 @@ a.nearby-card:hover { background: rgba(255, 255, 255, 0.12); }
   .dg-hero.dg-hero-compact { height: 250px; }
   .dg-hero.dg-hero-compact .dg-hero-inner { padding-bottom: 28px; }
 }
+.listing-grid.lg-big{grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:20px}
+.listing-grid.lg-big .lc-body h3{font-size:20px}
+.listing-card .lc-ph{aspect-ratio:4/3;background:linear-gradient(135deg,#d7eef1,#eae4d6)}

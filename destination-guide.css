@@ -74,7 +74,7 @@ img { display: block; max-width: 100%; height: auto; }
 .section-head { max-width: 780px; margin-bottom: 30px; }
 .section-head .dg-eyebrow { color: var(--ink-2); }
 .section.dark .dg-eyebrow { color: #a9cfd6; }
-.section-head h2 { font-family: "Instrument Serif", Georgia, serif; font-weight: 400; font-size: clamp(38px, 5.4vw, 62px); line-height: 1; margin: 0 0 14px; text-wrap: balance; }
+.section-head h2 { font-family: "Instrument Serif", Georgia, serif; font-weight: 400; font-size: clamp(30px, 3.4vw, 42px); line-height: 1.1; margin: 0 0 14px; text-wrap: balance; }
 .section-head p { font-size: 18px; line-height: 1.7; color: var(--muted); margin: 0; }
 .section.dark .section-head p { color: rgba(255, 255, 255, 0.75); }
 .prose { font-size: 17px; line-height: 1.8; color: #3d555c; max-width: 760px; }
@@ -221,10 +221,9 @@ a.nearby-card:hover { background: rgba(255, 255, 255, 0.12); }
   display: none !important;
 }
 
-/* Sentence-length heading under the hero (e.g. Broad Haven): smaller than section titles. */
+/* Sentence-length heading under the hero (e.g. Broad Haven): same size as the section titles. */
 .section-head h2.dg-lead-title {
-  font-size: clamp(26px, 3vw, 36px);
-  line-height: 1.2;
+  line-height: 1.15;
 }
 
 /* "Recommended" pill on a listing card, matching the Rwts page. */

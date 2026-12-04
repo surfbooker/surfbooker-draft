@@ -213,3 +213,10 @@ a.nearby-card:hover { background: rgba(255, 255, 255, 0.12); }
 .dg-jump {
   display: none !important;
 }
+
+/* Listing cards: no "Listed on Surfbooker" label, type label or "View" link (owner request). */
+.listing-card .badge.listed,
+.listing-card:not(.hub-card) .lc-meta,
+.listing-card .lc-action {
+  display: none !important;
+}

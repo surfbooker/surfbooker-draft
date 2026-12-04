@@ -224,7 +224,10 @@ a.nearby-card:hover { background: rgba(255, 255, 255, 0.12); }
 /* Sentence-length heading under the hero (e.g. Broad Haven): same size as the section titles. */
 .section-head h2.dg-lead-title {
   line-height: 1.15;
+  max-width: none;
+  text-wrap: pretty;
 }
+.section-head:has(> h2.dg-lead-title) { max-width: none; }
 
 /* "Recommended" pill on a listing card, matching the Rwts page. */
 .badge.recommended {
